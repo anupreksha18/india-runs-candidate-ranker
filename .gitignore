@@ -1,0 +1,21 @@
+
+embeddings.npy
+candidates.jsonl
+candidates_parsed.jsonl
+candidate_ids.json
+top100.json
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+*.egg-info/
